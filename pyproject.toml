@@ -37,6 +37,7 @@ include = ["pbg_lammps*"]
 
 [tool.setuptools.package-data]
 "pbg_lammps.composites" = ["*.composite.yaml"]
+"pbg_lammps.native" = ["*.cpp", "*.md"]
 
 [project.scripts]
 viva-lammps = "pbg_lammps.cli.__main__:main"
